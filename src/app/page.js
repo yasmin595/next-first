@@ -1,9 +1,12 @@
-import Image from "next/image";
+
+import LoginButton from "./components/loginButton";
 
 export default function Home() {
   return (
-   <div>
+   <div className="w-11/12 mx-auto ">
     <h1>hello world</h1>
+    <LoginButton></LoginButton>
+    
    </div>
   );
 }
